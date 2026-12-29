@@ -1,6 +1,6 @@
 # Motor de navio gigante
 
-**[Abrir a experiência →](https://victorsodre.github.io/motor-navio/)** · [Os 10 experimentos](docs/COLECAO.md) · [Publicação e manutenção](docs/PUBLICACAO.md)
+**[Abrir a experiência →](https://victorsodre.github.io/motor-navio/)** · [Página do projeto](https://ovictorlab.com/codigo/motor-navio) · [Os 10 experimentos](docs/COLECAO.md) · [Publicação e manutenção](docs/PUBLICACAO.md)
 
 [![Motor de navio — captura real da experiência](public/share.jpg)](https://victorsodre.github.io/motor-navio/)
 
