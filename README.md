@@ -8,7 +8,7 @@ Aplicação educativa 3D do motor do navio que leva minério do Brasil à China,
 
 ## Vídeo do canal
 
-Até 17/11/2026 às 16h (Brasília), a página mostra o vídeo de flutuação [Por que um navio de aço não afunda?](https://www.youtube.com/watch?v=SoQtd_t-MUk), com aviso de que ele não trata do motor, e o [Reel do motor no Instagram](https://www.instagram.com/reel/DfVTXkqEmNA/). A partir daí, o Short do EP341 ([zPVEOAuuBUg](https://www.youtube.com/watch?v=zPVEOAuuBUg)) entra sozinho (`next` em `src/content/video.ts`); o workflow reconstrói o site nesse dia para o `index.html` estático acompanhar.
+A página mostra o vídeo de flutuação [Por que um navio de aço não afunda?](https://www.youtube.com/watch?v=SoQtd_t-MUk), com aviso de que ele não trata do motor, e o [Reel do motor no Instagram](https://www.instagram.com/reel/DfVTXkqEmNA/). Para trocar o vídeo, ver `src/content/video.ts`.
 
 ## Executar
 
@@ -39,7 +39,7 @@ Um cilindro móvel e seis repetições visuais. As fontes sustentam 7 cilindros,
 
 ## Origem e documentação
 
-Origem: EP341 ([Reel do motor](https://www.instagram.com/reel/DfVTXkqEmNA/) e Short zPVEOAuuBUg).
+Origem: EP341 ([Reel do motor](https://www.instagram.com/reel/DfVTXkqEmNA/)).
 
 - [Apuração e fontes](docs/APURACAO.md), [escopo](docs/ESCOPO.md) e [direção visual](docs/DIRECAO-VISUAL.md).
 - [Arquitetura](docs/ARQUITETURA.md), [identidade](docs/IDENTIDADE-VISUAL.md), [assets](docs/ASSETS-E-FONTES.md) e [manutenção](docs/MANUTENCAO.md).
